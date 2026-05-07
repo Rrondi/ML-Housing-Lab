@@ -91,13 +91,5 @@ def main() -> None:
         st.subheader("Classification on holdout test")
         st.dataframe(bundle.clf_metrics.round(4), use_container_width=True)
 
-    st.divider()
-    st.markdown(
-        "**Go live:** push this folder to GitHub → "
-        "[Streamlit Community Cloud](https://streamlit.io/cloud) → New app → "
-        "pick the repo and set main file to `app.py`."
-    )
-
-
 if __name__ == "__main__":
     main()
